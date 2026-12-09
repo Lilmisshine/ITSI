@@ -1,0 +1,28 @@
+# Builds and runs ITSI: docker compose up --build
+#
+# Journals, documents and logs live in named volumes so they survive the
+# container. JOURNALS adds deployment journal sets to the build, e.g.
+# JOURNALS=production docker compose up --build; VERSION labels the JARs.
+services:
+  iTSI:
+    build:
+      context: .
+      args:
+        JOURNALS: ${JOURNALS:-}
+        VERSION: ${VERSION:-}
+    image: iTSI
+    ports:
+      - "${WEB_PORT:-8080}:8080"
+    volumes:
+      - journals:/opt/iTSI/journals
+      - documents:/opt/iTSI/documents
+      - logs:/opt/iTSI/logs
+    environment:
+      # Heap defaults to 75% of the container memory; override here, e.g. -Xms2g -Xmx2g
+      JAVA_OPTS: ${JAVA_OPTS:-}
+    restart: unless-stopped
+
+volumes:
+  journals:
+  documents:
+  logs:

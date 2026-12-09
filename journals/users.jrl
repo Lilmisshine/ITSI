@@ -1,0 +1,31 @@
+p({
+  "class":"foam.core.auth.User",
+  "id":42,
+  "spid":"iTSI",
+  "lifecycleState":1,
+  "group":"system",
+  "firstName":"admin",
+  "middleName":"",
+  "lastName":"admin",
+  "email":"admin@foamdev.com",
+  "userName":"admin",
+  "birthday":"1982-07-07T23:12:00.0Z",
+  "password":"og6zULrZSu0=:FbHXYuU/PrOvpa98csSebg3YZy940gbWHPtVsDQlifMo3Ji8/xDRO+YXk2GtQdJ8mbQoScZSZGu70r3tUsgbwg==",
+  "emailVerified":true,
+  "loginEnabled":true
+})
+p({
+  "class":"foam.core.auth.User",
+  "id":43,
+  "spid":"iTSI",
+  "lifecycleState":1,
+  "group":"anonymous",
+  "firstName":"Anonymous",
+  "lastName":"ITSI",
+  "email":"anonymous-iTSI@foamdev.com",
+  "userName":"anonymous-iTSI",
+  "emailVerified":true,
+  "loginEnabled":false,
+  "compliance":2,
+  "isPublic":false
+})

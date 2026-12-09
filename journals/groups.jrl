@@ -1,0 +1,7 @@
+p({
+  "class":"foam.core.auth.Group",
+  "id":"iTSI",
+  "enabled":true,
+  "description":"Main user group of $iTSI users",
+  "parent":"basicUser"
+})
