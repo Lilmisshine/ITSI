@@ -1,0 +1,23 @@
+p({class:"foam.core.auth.GroupPermissionJunction",sourceId:"iTSI",targetId:"user.readByGroup.iTSI"})
+
+// FOAM
+// simple password management
+p({class:"foam.core.auth.GroupPermissionJunction",sourceId:"iTSI",targetId:"menu.read.reset-password"})
+
+// spid
+p({class:"foam.core.auth.GroupPermissionJunction",sourceId:"iTSI",targetId:"serviceprovider.read.iTSI"})
+
+// Password
+p({class:"foam.core.auth.GroupPermissionJunction",sourceId:"iTSI",targetId:"service.passwordDAO"})
+p({class:"foam.core.auth.GroupPermissionJunction",sourceId:"iTSI",targetId:"menu.read.password"})
+p({class:"foam.core.auth.GroupPermissionJunction",sourceId:"iTSI",targetId:"password.create"})
+p({class:"foam.core.auth.GroupPermissionJunction",sourceId:"iTSI",targetId:"password.read.*"})
+p({class:"foam.core.auth.GroupPermissionJunction",sourceId:"iTSI",targetId:"password.update.*"})
+
+// specific model
+p({class:"foam.core.auth.GroupPermissionJunction",sourceId:"iTSI",targetId:"service.iTSIDAO"})
+p({class:"foam.core.auth.GroupPermissionJunction",sourceId:"iTSI",targetId:"iTSI.create"})
+p({class:"foam.core.auth.GroupPermissionJunction",sourceId:"iTSI",targetId:"iTSI.read.*"})
+p({class:"foam.core.auth.GroupPermissionJunction",sourceId:"iTSI",targetId:"iTSI.update.*"})
+p({class:"foam.core.auth.GroupPermissionJunction",sourceId:"iTSI",targetId:"iTSI.delete.*"})
+p({class:"foam.core.auth.GroupPermissionJunction",sourceId:"iTSI",targetId:"menu.read.iTSI.iTSI"})
